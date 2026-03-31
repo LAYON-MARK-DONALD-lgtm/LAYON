@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # layon-midterm
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
@@ -33,3 +34,6 @@ To learn more, take a look at the following resources:
 - [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
 
 <a href="https://v0.app/chat/api/kiro/clone/LAYON-MARK-DONALD-lgtm/layon-midterm" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+=======
+# LAYON
+>>>>>>> 6c938d205a2a2f8f31fde60027ef62741fc9de5e
